@@ -2,6 +2,10 @@
 
 **Live Solana Market-Structure Newsroom & Editorial Brief Generator** built for **Superteam Long Tail Track 4: Analytics, Data & Media** (`https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data`).
 
+- **Live Newsroom:** https://cocvn157.github.io/solanaledger-brief/
+- **GitHub Repository:** https://github.com/cocvn157/solanaledger-brief
+- **Demo Video (`1280×720` HD):** https://cdn.jsdelivr.net/gh/cocvn157/solanaledger-brief@f33a16cfc782766ac510e7d672179eb016b24daf/solanaledger-demo.mp4
+
 SolanaLedger pairs live CoinGecko Solana DEX cohort feeds (Trending Pools vs. New Launches) with live Solana Mainnet-Beta JSON-RPC mint & epoch inspection to measure **DEX concentration (HHI)**, **volume-to-reserve turnover anomalies**, **buy/sell order-flow skew**, and **Token-2022 / authority-revocation hygiene** — then exports a publication-ready **Markdown Dispatch**, **5-Post X Thread (`<= 280` chars each)**, **Open Data (CSV/JSON)**, and a **1200×675 Editorial Infographic PNG**.
 
 ---
